@@ -67,4 +67,5 @@
 | Testing Area | Status |
 |---|---|
 | Player Movement | Passed |
-| Player Jump | Update with verified results |
+| Player Jump | Passed |
+

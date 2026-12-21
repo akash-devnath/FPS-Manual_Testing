@@ -65,7 +65,7 @@ Additional testing Stories will be added as the project progresses.
 | Player Movement | Completed |
 | Player Jump | Completed |
 | Camera Controls | Pending |
-| Weapon System | Planned |
+| Weapon System | Completed |
 | Enemy System | Planned |
 | Spawn Gate and Objectives | Planned |
 | Game Flow and UI | Planned |
